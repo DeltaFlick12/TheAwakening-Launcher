@@ -1,9 +1,9 @@
 
 <img src="https://hastastudios.com.br/Launcher/assets/logo.png" alt="Logo" width="450">
 
-# Hasta Studios Launcher
+# TAK Studios Launcher
 
-A custom launcher for all Hasta Studios projects.
+A custom launcher for all TAK Studios projects.
 
 ![Launcher Screenshot](https://hastastudios.com.br/launcher2.png)
 
@@ -18,7 +18,7 @@ A custom launcher for all Hasta Studios projects.
 - 🔒 Full account management:
   - Add multiple accounts and easily switch between them.
   - Microsoft (OAuth 2.0) and custom authentication server fully supported.
-  - Credentials are never stored and transmitted directly to Hasta Studios or Microsoft.
+  - Credentials are never stored and transmitted directly to TAKs Studios or Microsoft.
 
 ## Usage
 

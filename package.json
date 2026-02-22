@@ -1,13 +1,13 @@
 {
-    "name": "HastaStudiosLauncher",
-    "version": "2.1.1",
+    "name": "TheAwakeningLauncher",
+    "version": "1.0.0",
     "productName": "The Awakening SMP",
-    "description": "Oficial Laucnher For All Hasta Studios Projects",
-    "author": "Shisuys (https://github.com/shisuiicaro/)",
+    "description": "Oficial Laucnher For The Awakening SMP",
+    "author": "Know.Dev (https://github.com/DeltaFlick12/)",
     "license": "UNLICENSED",
-    "homepage": "https://github.com/Shisuiicaro/HastaStudiosLauncher",
+    "homepage": "https://github.com/DeltaFlick12/TheAwakening-Launcher",
     "bugs": {
-        "url": "https://discord.gg/hastastudios"
+        "url": "https://discord.gg/Smku2mhb43"
     },
     "private": true,
     "main": "index.js",

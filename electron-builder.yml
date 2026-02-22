@@ -1,8 +1,8 @@
-appId: 'HastaStudiosLauncher'
+appId: 'TheAwakeningLauncher'
 productName: 'The Awakening SMP'
 artifactName: '${productName}-setup-${version}.${ext}'
 
-copyright: 'Copyright © 2018-2024 Shisuys'
+copyright: 'Copyright © 2018-2024 Know.Dev'
 
 asar: true
 compression: 'maximum'
@@ -40,8 +40,8 @@ mac:
 # Linux Configuration
 linux: 
   target: 'AppImage'
-  maintainer: 'Shisuys'
-  vendor: 'Shisuys'
+  maintainer: 'Know.Dev'
+  vendor: 'Know.Dev'
   synopsis: 'The Awakening SMP Launcher'
   description: 'Official Launcher for The Awakening SMP'
   category: 'Game'
